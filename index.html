@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            box-sizing: border-box;
+        }
+
+        :root {
+            --header-height: 130px;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Montserrat", sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 100vh;
+        }
+
+        #header {
+
+            background-color: #115711;
+            display: grid;
+            align-items: center;
+            padding: 10px 30px;
+            grid-template-columns: 200px auto;
+            height: var(--header-height);
+
+            .logo {
+                padding: 20px
+            }
+
+            .logo img {
+                max-width: 80%;
+            }
+
+            nav {
+                display: flex;
+                justify-content: space-between;
+                margin: 0 30px 0 100px;
+            }
+
+            ul {
+                display: flex;
+                gap: 20px;
+                padding: 0;
+                margin: 0;
+            }
+
+            li {
+                list-style: none;
+            }
+
+            a {
+                color: #fff;
+                text-decoration: none;
+                font-size: 16pt;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+
+        }
+
+        .product-sect {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            box-shadow: #f1f1f1 0px 0px 10px 4px;
+            border-radius: 20px;
+            padding: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #2b2b2b;
+
+            img {
+                max-height: 100px;
+            }
+        }
+
+        #hero {
+            position: relative;
+            height: calc(100vh - var(--header-height) - 200px);
+            display: flex;
+            align-items: center;
+
+            &::before {
+                content: "";
+                background-image: url(img/hero.png);
+                background-size: cover;
+                background-repeat: no-repeat;
+                position: absolute;
+                top: 0;
+                left: 0;
+                height: 100%;
+                width: 100%;
+                z-index: -1;
+                filter: brightness(0.5) blur(2px);
+            }
+
+            h1 {
+                margin: 0;
+                padding: 30px;
+                color: #fff;
+            }
+
+            div {
+                transform: translate(30px, -50px);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            div a {
+                background-color: #fff;
+                text-decoration: none;
+                border-radius: 20px;
+                padding: 10px 30px;
+                color: #2b2b2b;
+            }
+        }
+
+        #sections,
+        #ofertas {
+            margin: 10px;
+            margin-top: 50px;
+            padding: 0 5vw;
+            color: #2b2b2b;
+
+            .cont {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, 200px);
+                gap: 20px;
+            }
+        }
+
+        footer {
+            color: #fff;
+            background-color: #115711;
+            height: 70px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="Logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="aboutus.html">Sobre Nosotros</a></li>
+            </ul>
+            <ul>
+                <li><a href="" id="userlink">Usuario</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div id="hero">
+            <div>
+                <h1>Nuevas ofertas!</h1>
+                <a href="#ofertas">Ir a ofertas</a>
+            </div>
+        </div>
+        <section id="sections">
+            <h2>Secciones</h2>
+
+            <div class="cont">
+
+                <a class="product-sect" href="/seccion/abarrotes">
+                    <img src="img/abarrotes.png" alt="abarrotes">
+                    <p>Abarrotes</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/bebes">
+                    <img src="img/bebes.png" alt="bebes">
+                    <p>Bebés</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/belleza">
+                    <img src="img/belleza.png" alt="belleza">
+                    <p>Belleza</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/carnes">
+                    <img src="img/carnes.png" alt="carnes">
+                    <p>Carnes</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/comida">
+                    <img src="img/comida.png" alt="comida">
+                    <p>Comida</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/congelados">
+                    <img src="img/congelados.png" alt="congelados">
+                    <p>Congelados</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/frutas">
+                    <img src="img/frutas.png" alt="frutas">
+                    <p>Frutas</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/hogar">
+                    <img src="img/hogar.png" alt="hogar">
+                    <p>Hogar</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/lacteos">
+                    <img src="img/lacteos.png" alt="lacteos">
+                    <p>Lácteos</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/licores">
+                    <img src="img/licores.png" alt="licores">
+                    <p>Licores</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/limpieza">
+                    <img src="img/limpieza.png" alt="limpieza">
+                    <p>Limpieza</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/mascotas">
+                    <img src="img/mascotas.png" alt="mascotas">
+                    <p>Mascotas</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/panaderia">
+                    <img src="img/panaderia.png" alt="panaderia">
+                    <p>Panadería</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/snacks">
+                    <img src="img/snacks.png" alt="snacks">
+                    <p>Snacks</p>
+                </a>
+
+            </div>
+
+        </section>
+        <section id="ofertas">
+            <h2>Ofertas</h2>
+
+            <div class="cont">
+
+                <a class="product-sect" href="/seccion/abarrotes">
+                    <img src="img/abarrotes.png" alt="abarrotes">
+                    <p>Abarrotes</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/bebes">
+                    <img src="img/bebes.png" alt="bebes">
+                    <p>Bebés</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/belleza">
+                    <img src="img/belleza.png" alt="belleza">
+                    <p>Belleza</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/carnes">
+                    <img src="img/carnes.png" alt="carnes">
+                    <p>Carnes</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/comida">
+                    <img src="img/comida.png" alt="comida">
+                    <p>Comida</p>
+                </a>
+                <a class="product-sect" href="/seccion/licores">
+                    <img src="img/licores.png" alt="licores">
+                    <p>Licores</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/limpieza">
+                    <img src="img/limpieza.png" alt="limpieza">
+                    <p>Limpieza</p>
+                </a>
+                <a class="product-sect" href="/seccion/panaderia">
+                    <img src="img/panaderia.png" alt="panaderia">
+                    <p>Panadería</p>
+                </a>
+
+                <a class="product-sect" href="/seccion/snacks">
+                    <img src="img/snacks.png" alt="snacks">
+                    <p>Snacks</p>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+    <footer>
+        <div>Supermercado Aserrí</div>
+        <div>&copy;2025</div>
+    </footer>
+    <script>
+        if (localStorage.getItem("user")) {
+            document.getElementById("userlink").href = "user.html"
+        } else {
+            document.getElementById("userlink").textContent = "Iniciar Sesión"
+            document.getElementById("userlink").href = "login.html"
+        }
+    </script>
+</body>
+
+</html>
